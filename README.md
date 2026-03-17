@@ -36,6 +36,8 @@ TB_FUNCIONARIO
 
 ## ▶️ Execução
 
+Configurar as credenciais do banco de dados no arquivo persistence.xml.
+
 Executar a classe:
 Main.java
 
